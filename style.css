@@ -1,0 +1,720 @@
+/* CSS Reset and Basic Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: 'Paperlogy',sans-serif; line-height: 1.6; color: #333; background: linear-gradient(135deg, #ffd93d 0, #f4e79d 25%, #e8f5e8 75%, #a8e6cf 100%); overflow-x: hidden; margin: 0; padding: 0; }
+/* //////////////////////////////이미지 수정한 부분 */
+img { width: 100%; height: auto; /* Maintain aspect ratio */ }
+/* /////////////////////////////////////// */
+/* Header Styles */
+.header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+
+.header-top { background: gold; padding: 8px 0; text-align: center; font-size: 14px; color: #333; }
+
+.new-badge { background: #000; color: #fff; padding: 2px 8px; border-radius: 12px; font-size: 12px; margin-right: 10px; }
+
+.navbar { padding: 20px 0; }
+
+.nav-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+
+.logo { display: flex; align-items: center; gap: 10px; }
+
+.grid-icon { width: 24px; height: 24px; background: #34d399; border-radius: 4px; position: relative; }
+
+.grid-icon::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 12px; height: 12px; background-image: linear-gradient(45deg, transparent 30%, #fff 30%, #fff 70%, transparent 70%),linear-gradient(-45deg, transparent 30%, #fff 30%, #fff 70%, transparent 70%); }
+
+.hub-text { font-family: 'SUIT Variable',sans-serif; font-size: 24px; font-weight: 600; color: #333; }
+
+.nav-menu { display: flex; list-style: none; gap: 40px; }
+
+.nav-menu a { text-decoration: none; color: #333; font-weight: 500; display: inline-block; transition: transeform 0.3 ease,color 0.3s ease; }
+
+.nav-menu a:hover { color: #34d399; transform: scale(1.1); }
+
+.social-icons { display: flex; gap: 15px; }
+
+.social-icon { width: 20px; height: 20px; background: #ccc; border-radius: 50%; display: block; transition: background 0.3s ease; }
+
+.social-icon:hover { background: #34d399; }
+
+/* Main Container */
+.main-container { margin-top: 120px; max-width: 1400px; margin-left: auto; margin-right: auto; background: rgba(255, 255, 255, 0.95); border-radius: 40px; padding: 80px 60px; position: relative; box-shadow: 0 30px 100px rgba(0, 0, 0, 0.08); backdrop-filter: blur(10px); }
+
+/* main Section */
+.main-section { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; min-height: 500px; margin-bottom: 100px; }
+
+.main-content { padding-right: 40px; }
+
+.badge { background: #ffd93d; color: #666; padding: 6px 12px; border-radius: 20px; font-size: 12px; display: inline-block; margin-bottom: 10px; }
+
+.main-subtitle { color: #666; margin-bottom: 30px; font-size: 14px; }
+
+.main-title { font-family: 'SUIT Variable',sans-serif; font-size: 54px; font-weight: 800; line-height: 1.1; color: #1a1a1a; margin-bottom: 30px; }
+
+.main-description { font-size: 22px; color: #666; margin-bottom: 40px; line-height: 1.6; }
+
+.main-buttons { display: flex; gap: 20px; }
+
+.btn-primary { background: #e0e0e0; color: #1a1a1a; padding: 16px 32px; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; display: inline-block; }
+
+.btn-primary:hover { background: linear-gradient(135deg, #f4e79d 0, #e8f5e8 50%, #a8e6cf 100%); border: none; transform: translateY(-2px); }
+
+.btn-secondary { background: #e0e0e0; color: #1a1a1a; border: none; padding: 16px 32px; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; display: inline-block; }
+
+.btn-secondary:hover { background: linear-gradient(135deg, #f4e79d 0, #e8f5e8 50%, #a8e6cf 100%); border: none; transform: translateY(-2px); }
+
+/* main Image */
+.main-image { position: relative; height: 450px; background: linear-gradient(135deg, #f4e79d 0, #e8f5e8 50%, #a8e6cf 100%); border-radius: 30px; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
+
+.lottie-container { position: relative; width: 100%; height: 100%; }
+
+.floating-icons { position: absolute; top: 0; left: 0; right: 0; bottom: 0; pointer-events: none; }
+
+.icon { position: absolute; width: 30px; height: 30px; border-radius: 50%; animation: float 3s ease-in-out infinite; }
+
+.icon-1 { top: 30px; right: -20px; background: linear-gradient(45deg, #fbbf24, #f59e0b); animation-delay: 0s; }
+
+.icon-2 { top: 120px; left: -25px; background: linear-gradient(45deg, #34d399, #10b981); animation-delay: 1.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-10px) rotate(180deg); }
+}
+
+/* Companies Section */
+.companies-section { text-align: center; margin-top: 80px; margin-bottom: 100px; position: relative; }
+
+.companies-title { color: #666; margin-bottom: 40px; font-size: 16px; }
+
+.companies-logos { display: flex; justify-content: center; gap: 80px; flex-wrap: wrap; align-items: center; }
+
+.logo-item { font-family: 'SUIT Variable',sans-serif; font-size: 22px; font-weight: 600; color: #6b7280; opacity: 0.8; transition: all 0.3s ease; padding: 12px 20px; border-radius: 8px; background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(5px); }
+
+.logo-item:hover { opacity: 1; color: #333; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); }
+
+/* Companies Section Outside */
+.companies-section-outside { background: rgba(255, 215, 77, 0.2); border-radius: 40px; padding: 40px 0; margin-top: -40px; position: relative; z-index: 1; }
+/* 
+.companies-section-outside .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.companies-section-outside .companies-title {
+color: #374151;
+margin-bottom: 30px;
+font-size: 16px;
+font-weight: 500;
+}
+
+.companies-section-outside .companies-logos {
+display: flex;
+justify-content: center;
+gap: 60px;
+flex-wrap: wrap;
+align-items: center;
+}
+
+.companies-section-outside .logo-item {
+font-family: 'SUIT Variable',sans-serif;
+font-size: 20px;
+font-weight: 600;
+color: #4b5563;
+opacity: 0.8;
+transition: all 0.3s ease;
+padding: 8px 16px;
+border-radius: 6px;
+background: rgba(255, 255, 255, 0.6);
+backdrop-filter: blur(5px);
+}
+
+.companies-section-outside .logo-item:hover {
+opacity: 1;
+color: #1f2937;
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Ideas Section 어바웃미섹션*/
+.ideas-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto 100px; display: flex; justify-content: space-between; align-items: flex-start; gap: 80px; }
+
+.ideas-section .section-title { flex: 0 0 auto; margin-right: 40px; }
+
+.ideas-section .section-description { flex: 0 0 auto; max-width: 400px; }
+
+/* 어바웃미 내용 */
+.accordion-container { flex: 1; min-width: 400px; }
+
+.accordion-item { margin-bottom: 20px; padding: 30px; background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.3); transition: all 0.3s ease; }
+
+.accordion-item:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); }
+
+.accordion-item h3 { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 15px; }
+
+.accordion-item p { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 16px; color: #666; line-height: 1.6; }
+
+/* .learn-more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'SUIT Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    color: #666;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+}
+
+.learn-more-btn:hover {
+color: #333;
+transform: translateX(5px);
+}
+
+.section-title {
+font-family: 'SUIT Variable',sans-serif;
+font-size: 48px;
+font-weight: 800;
+color: #1a1a1a;
+margin-bottom: 20px;
+line-height: 1.2;
+}
+
+.section-description {
+font-size: 18px;
+color: #666;
+margin-bottom: 30px;
+line-height: 1.6;
+}
+
+/* .learn-more-btn {
+    color: #34d399;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 50px;
+    display: inline-block;
+} */
+
+.accordion-container { display: flex; flex-direction: column; gap: 20px; }
+
+.accordion-item { border: 1px solid #e0e0e0; border-radius: 12px; padding: 30px; transition: all 0.3s ease; }
+
+.accordion-item:hover { border-color: #34d399; box-shadow: 0 10px 30px rgb(52, 211, 153, 0.1); }
+
+.accordion-item h3 { font-family: 'SUIT Variable',sans-serif; font-size: 24px; font-weight: 700; margin-bottom: 15px; color: #1a1a1a; }
+
+.accordion-item p { color: #666; line-height: 1.6; }
+
+/* Bottom Navigation */
+/* .bottom-nav {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.bottom-nav ul {
+display: flex;
+justify-content: center;
+list-style: none;
+gap: 40px;
+background: #333;
+padding: 15px 30px;
+border-radius: 30px;
+display: inline-flex;
+}
+
+.bottom-nav a {
+color: #fff;
+text-decoration: none;
+font-weight: 500;
+transition: color 0.3s ease;
+}
+
+.bottom-nav a:hover {
+color: gold;
+}
+
+/* Success Section - 스킬섹션*/
+.success-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto; }
+
+.success-container { display: flex; align-items: center; gap: 80px; margin-bottom: 80px; }
+
+/* .success-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.photo-card {
+width: 300px;
+height: 400px;
+background: linear-gradient(135deg, #34d399, #f59e0b);
+border-radius: 20px;
+padding: 20px;
+transform: rotate(-5deg);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+transition: transform 0.3s ease;
+}
+
+.photo-card:hover {
+transform: rotate(-2deg) translateY(-10px);
+}
+/* 카드 */
+.photo-placeholder { width: 100%; height: 100%; background: rgba(255, 255, 255, 0.9); border-radius: 15px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+.photo-content { font-size: 60px; display: flex; gap: 20px; }
+
+.success-content { flex: 1; text-align: left; }
+
+.stats-container { display: flex; gap: 40px; margin-top: 40px; }
+
+.stat-item { text-align: left; }
+
+.stat-number { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; line-height: 1; margin-bottom: 8px; }
+
+.stat-label { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 16px; color: #666; text-transform: capitalize; }
+/* tools & skill */
+
+.service-icons { display: flex; justify-content: center; gap: 100px; flex-wrap: wrap; padding-top: 60px; border-top: 1px solid rgba(0, 0, 0, 0.1); }
+
+.service-icon { display: flex; flex-direction: column; align-items: center; gap: 15px; opacity: 0.7; transition: all 0.3s ease; }
+
+.service-icon:hover { opacity: 1; transform: translateY(-5px); }
+
+.icon-placeholder { width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(45deg, #e5e7eb, #f3f4f6); border: 2px solid #d1d5db; }
+
+.service-icon span { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 14px; color: #374151; font-weight: 500; }
+
+.success-badge { background: #f0f0f0; color: #666; padding: 8px 16px; border-radius: 20px; font-size: 14px; display: inline-block; margin-bottom: 20px; }
+
+.success-title { font-family: 'SUIT Variable',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; margin-bottom: 20px; line-height: 1.2; }
+
+.success-description { font-size: 18px; color: #666; margin-bottom: 50px; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+.stats-container { display: flex; justify-content: center; gap: 80px; margin-bottom: 50px; }
+
+.stat-item { text-align: center; }
+
+.stat-number { font-family: 'SUIT Variable',sans-serif; font-size: 72px; font-weight: 800; color: #1a1a1a; display: block; line-height: 1; }
+
+.stat-label { color: #666; font-size: 16px; margin-top: 10px; }
+
+.tags-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+
+.tag { background: #f8f9fa; color: #666; padding: 8px 16px; border-radius: 20px; font-size: 14px; transition: all 0.3s ease; }
+
+.tag:hover { background: #007bff; color: #fff; }
+
+/* Brand Section */
+/* .brand-section {
+    padding: 120px 20px;
+    max-width: 1400px;
+    margin: 0 auto 100px;
+}
+
+.brand-header {
+text-align: center;
+margin-bottom: 80px;
+}
+
+.brand-content {
+display: flex;
+gap: 60px;
+align-items: stretch;
+position: relative;
+}
+
+.client-approach-card {
+flex: 2;
+background: linear-gradient(135deg, #34d399, #10b981);
+border-radius: 30px;
+padding: 60px 40px;
+color: #fff;
+position: relative;
+min-height: 500px;
+}
+
+.client-approach-card h3 {
+font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+font-size: 32px;
+font-weight: 700;
+margin-bottom: 20px;
+color: #fff;
+}
+
+.client-approach-card p {
+font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+font-size: 18px;
+line-height: 1.6;
+margin-bottom: 30px;
+opacity: 0.9;
+}
+
+.client-approach-card .feature-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.client-approach-card .feature-list li {
+font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+font-size: 16px;
+margin-bottom: 12px;
+opacity: 0.9;
+display: flex;
+align-items: center;
+}
+
+.person-working {
+position: absolute;
+bottom: 30px;
+right: 30px;
+}
+
+.person-illustration-2 {
+font-size: 80px;
+opacity: 0.8;
+}
+
+.team-cards {
+flex: 1;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.team-card {
+background: linear-gradient(135deg, #a855f7, #7c3aed);
+border-radius: 20px;
+padding: 40px 30px;
+color: #fff;
+text-align: center;
+transform: rotate(90deg);
+height: 200px;
+display: flex;
+align-items: center;
+justify-content: center;
+writing-mode: vertical-lr;
+text-orientation: mixed;
+}
+
+.team-card span {
+font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+font-size: 18px;
+font-weight: 600;
+white-space: nowrap;
+}
+
+.brand-badge {
+background: #fff;
+color: #666;
+padding: 8px 16px;
+border-radius: 20px;
+font-size: 14px;
+display: inline-block;
+margin-bottom: 20px;
+}
+
+.brand-title {
+font-family: 'SUIT Variable',sans-serif;
+font-size: 48px;
+font-weight: 800;
+color: #1a1a1a;
+margin-bottom: 20px;
+line-height: 1.2;
+}
+
+.brand-description {
+font-size: 18px;
+color: #666;
+margin-bottom: 50px;
+line-height: 1.6;
+}
+
+.features-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 40px;
+margin-bottom: 60px;
+}
+
+.feature-item {
+background: #f8f9fa;
+padding: 40px;
+border-radius: 20px;
+transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+transform: translateY(-10px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item h4 {
+color: #666;
+font-size: 14px;
+margin-bottom: 10px;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+.feature-item h3 {
+font-family: 'SUIT Variable',sans-serif;
+font-size: 24px;
+font-weight: 700;
+margin-bottom: 15px;
+color: #1a1a1a;
+}
+
+.feature-item p {
+color: #666;
+margin-bottom: 20px;
+line-height: 1.6;
+}
+
+.feature-list {
+list-style: none;
+}
+
+.feature-list li {
+color: #333;
+margin-bottom: 8px;
+font-weight: 500;
+}
+
+/* Moving Text */
+.moving-text { overflow: hidden; white-space: nowrap; margin: 20px 0; }
+
+.moving-text-content { display: inline-block; animation: scroll 20s linear infinite; font-family: 'SUIT Variable',sans-serif; font-size: 32px; font-weight: 700; color: #666; }
+
+.moving-text-content span { margin-right: 60px; }
+
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Process Section */
+.process-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto 100px; }
+
+.process-container { display: flex; align-items: center; gap: 80px; margin-bottom: 80px; }
+
+.process-content { flex: 1; text-align: left; }
+
+.process-video { flex: 1; display: flex; justify-content: center; }
+
+.video-card { width: 350px; height: 450px; background: linear-gradient(135deg, #f59e0b, #d97706); border-radius: 20px; padding: 20px; transform: rotate(5deg); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease; }
+
+.video-card:hover { transform: rotate(2deg) translateY(-10px); }
+
+.video-placeholder { width: 100%; height: 100%; background: rgba(255, 255, 255, 0.9); border-radius: 15px; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+
+.play-button { width: 80px; height: 80px; background: rgba(0, 0, 0, 0.8); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; color: #fff; cursor: pointer; transition: all 0.3s ease; }
+
+.play-button:hover { background: rgba(0, 0, 0, 0.9); transform: scale(1.1); }
+
+.services-tags-section { padding: 60px 20px; text-align: center; background: rgba(248, 250, 252, 0.5); }
+
+.services-tags { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; }
+
+.service-tag { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 25px; padding: 12px 24px; font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 14px; color: #374151; font-weight: 500; transition: all 0.3s ease; white-space: nowrap; }
+
+.service-tag:hover { background: rgba(255, 255, 255, 1); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); }
+
+.process-badge { background: #f0f0f0; color: #666; padding: 8px 16px; border-radius: 20px; font-size: 14px; display: inline-block; margin-bottom: 20px; }
+
+.process-title { font-family: 'SUIT Variable',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; margin-bottom: 20px; line-height: 1.2; }
+
+.process-description { font-size: 18px; color: #666; margin-bottom: 50px; line-height: 1.6; }
+
+.process-steps { display: flex; gap: 40px; justify-content: space-between; margin-bottom: 50px; }
+
+.step-item { flex: 1; text-align: left; position: relative; }
+
+.step-number { width: 40px; height: 40px; background: linear-gradient(135deg, #f59e0b, #d97706); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 20px; }
+
+.step-item h5 { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 20px; font-weight: 600; margin-bottom: 15px; color: #1a1a1a; }
+
+.step-item p { color: #666; line-height: 1.6; }
+
+.help-message { text-align: center; margin: 40px 0; }
+
+.help-message p { font-size: 18px; color: #333; font-weight: 600; }
+
+.services-tags { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+
+.service-tag { background: #f8f9fa; color: #666; padding: 12px 24px; border-radius: 25px; font-size: 14px; transition: all 0.3s ease; }
+
+.service-tag:hover { background: #007bff; color: #fff; transform: translateY(-2px); }
+
+/* Works Section - publishing */
+.works-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto 100px; background: linear-gradient(135deg, #e0e7ff, #f3e8ff); border-radius: 40px; }
+
+.works-header { text-align: center; margin-bottom: 80px; }
+
+.works-grid { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; }
+
+.work-item { width: 510px; height: 400px; border-radius: 25px; padding: 30px; position: relative; overflow: hidden; transition: all 0.3s ease; }
+
+.work-item:hover { transform: translateY(-10px) scale(1.02); }
+
+.loChil-card, .mNyang-card { background: linear-gradient(135deg, #ff6b6b, #feca57); }
+
+.nexa-card { background: linear-gradient(135deg, #2c2c2c, #1a1a1a); }
+
+.happy-card { background: linear-gradient(135deg, #a855f7, #7c3aed); }
+
+.work-header { margin-bottom: 20px; }
+
+.work-header h5 { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+
+.work-category { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 14px; color: rgba(255, 255, 255, 0.8); text-transform: uppercase; letter-spacing: 1px; }
+
+/* 카드이미지 */
+
+.work-image { display: flex; align-items: center; justify-content: center; /* height: 250px; */ }
+
+.work-image img { width: 100%; height: auto; top: 30px; }
+
+.works-badge { background: #f0f0f0; color: #666; padding: 8px 16px; border-radius: 20px; font-size: 14px; display: inline-block; margin-bottom: 20px; }
+
+.works-title { font-family: 'SUIT Variable',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; margin-bottom: 20px; line-height: 1.2; }
+
+.works-description { font-size: 18px; color: #666; margin-bottom: 50px; line-height: 1.6; }
+
+.works-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+
+.work-item { background: #f8f9fa; border-radius: 20px; padding: 30px; text-align: center; transition: all 0.3s ease; }
+
+.work-item:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); }
+
+.work-item h5 { font-family: 'SUIT Variable',sans-serif; font-size: 24px; font-weight: 700; margin-bottom: 10px; color: #1a1a1a; }
+
+.work-category { color: #666; font-size: 14px; margin-bottom: 20px; display: block; }
+
+.work-image { width: 100%; height: 200px; background: linear-gradient(135deg, #667eea 0, #764ba2 100%); border-radius: 12px; }
+
+/* Testimonials Section 디자인섹션 */
+.testimonials-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto 100px; background: linear-gradient(135deg, #fdf2f8, #f3e8ff); border-radius: 40px; }
+.testimonials-header { text-align: center; }
+
+.customer-avatars { display: flex; justify-content: center; gap: -10px; margin-bottom: 30px; }
+
+.avatar { width: 60px; height: 60px; border-radius: 50%; background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 3px solid #fff; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-left: -10px; }
+
+.testimonials-grid { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; }
+
+.testimonial-item { width: 350px; background: #fff; border-radius: 20px; padding: 30px; position: relative; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: all 0.1s ease; }
+
+.testimonial-item:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); }
+
+.testimonial-close { position: absolute; top: 20px; right: 20px; width: 24px; height: 24px; border-radius: 50%; background: #f3f4f6; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #9ca3af; cursor: pointer; }
+
+.testimonial-author { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+
+.author-avatar { width: 50px; height: 50px; border-radius: 50%; background: #f3f4f6; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+
+.author-info h3 { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 18px; font-weight: 600; color: #1a1a1a; margin: 0; }
+
+.author-info span { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 14px; color: #6b7280; }
+
+.testimonial-item blockquote { font-family: 'SUIT Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 16px; line-height: 1.6; color: #374151; margin: 0; font-style: normal; }
+
+.testimonials-title { font-family: 'SUIT Variable',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; margin-bottom: 20px; line-height: 1.2; }
+
+.testimonials-description { font-size: 18px; color: #666; margin-bottom: 50px; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 40px; }
+
+.testimonial-item { background: #f8f9fa; padding: 40px; border-radius: 20px; text-align: left; transition: all 0.3s ease; }
+
+.testimonial-item:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); }
+
+.testimonial-item blockquote { font-size: 16px; line-height: 1.6; color: #333; margin-bottom: 30px; font-style: italic; }
+
+.testimonial-author { display: flex; align-items: center; gap: 15px; }
+
+.author-avatar { width: 50px; height: 50px; background: linear-gradient(135deg, #667eea 0, #764ba2 100%); border-radius: 50%; }
+
+.author-info h3 { font-family: 'SUIT Variable',sans-serif; font-size: 18px; font-weight: 600; margin-bottom: 5px; color: #1a1a1a; }
+
+.author-info span { color: #666; font-size: 14px; }
+
+/* /////////////////////////////////////////CTA Section 컨텍트 */
+.cta-section { padding: 120px 20px; max-width: 1400px; margin: 0 auto 100px; text-align: center; background: linear-gradient(135deg, #f8fafc, #e2e8f0); border-radius: 40px; margin-bottom: 40px; }
+
+.cta-moving-text { margin-top: 60px; overflow: hidden; width: 100%; }
+
+.cta-moving-text .moving-text-content { display: flex; gap: 40px; animation: moveLeft 20s linear infinite; }
+
+.cta-moving-text span { font-family: 'Paperlogy',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size: 24px; font-weight: 600; color: #64748b; white-space: nowrap; }
+
+.cta-badge { background: #f0f0f0; color: #666; padding: 8px 16px; border-radius: 20px; font-size: 14px; display: inline-block; margin-bottom: 20px; }
+
+.cta-title { font-family: 'SUIT Variable',sans-serif; font-size: 48px; font-weight: 800; color: #1a1a1a; margin-bottom: 20px; line-height: 1.2; }
+
+.cta-description { font-size: 18px; color: #666; margin-bottom: 40px; line-height: 1.6; }
+
+.cta-moving-text { margin-top: 60px; overflow: hidden; white-space: nowrap; }
+
+.cta-moving-text .moving-text-content { animation: scroll 15s linear infinite; }
+
+/* Footer */
+.footer { background: #1a1a1a; color: #fff; padding: 60px 0; margin-top: 100px; }
+
+.footer-content { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+
+.footer-section h4 { font-family: 'SUIT Variable',sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+
+.footer-links { list-style: none; }
+
+.footer-links li { margin-bottom: 10px; }
+
+.footer-links a { color: #ccc; text-decoration: none; transition: color 0.3s ease; }
+
+.footer-links a:hover { color: #fff; }
+
+/* Modal */
+.contact-modal { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.8); z-index: 2000; justify-content: center; align-items: center; }
+
+.modal-content { background: #fff; padding: 60px; border-radius: 20px; max-width: 600px; width: 90%; text-align: center; }
+
+.modal-content h2 { font-family: 'SUIT Variable',sans-serif; font-size: 36px; font-weight: 800; margin-bottom: 20px; color: #1a1a1a; }
+
+.contact-info { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 40px 0; }
+
+.contact-item { text-align: left; }
+
+.contact-item h6 { font-family: 'SUIT Variable',sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #1a1a1a; }
+
+.contact-item p { color: #666; margin-bottom: 10px; line-height: 1.6; }
+
+.contact-item a { color: #007bff; text-decoration: none; font-weight: 600; }
+
+.privacy-policy { margin-top: 30px; }
+
+.privacy-policy label { display: flex; align-items: center; gap: 10px; justify-content: center; color: #666; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-menu { display: none; }
+  .hero-section { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+  .hero-title { font-size: 48px; }
+  .section-title { font-size: 36px; }
+  .main-container { padding: 30px; margin-top: 100px; border-radius: 20px; }
+  .stats-container { flex-direction: column; gap: 40px; }
+  .companies-logos { gap: 30px; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .contact-info { grid-template-columns: 1fr; }
+}
+
+/* Cache Control */
+html { cache-control: no-cache; }
+
+/* Animation Classes for GSAP */
+.fade-in { opacity: 0; transform: translateY(30px); }
+
+.slide-in-left { opacity: 0; transform: translateX(-50px); }
+
+.slide-in-right { opacity: 0; transform: translateX(50px); }
+
+.scale-in { opacity: 0; transform: scale(0.8); }
